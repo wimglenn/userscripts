@@ -1,7 +1,8 @@
 # Advent Of Code Easter eggs reveal
 
 The prose in every Advent of Code puzzle has an Easter egg somewhere, which is some extra text revealed by a hover mouseover event.
-They are hidden until you've completed all stars for that year, after which they are highlighted in the prose with a dotted yellow underline.
+They remain hidden until you've completed all stars for that year, after which they're highlighted in the prose with a dotted yellow underline.
+
 For example, here is the highlighted Easter egg for [`--- 2026 Day 11: Sprawling Warehouse ---`](https://adventofcode.com/2026/day/11)
 
 ![2026-q11-easter-egg.png](2026-q11-easter-egg.png)
