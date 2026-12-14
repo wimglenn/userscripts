@@ -1,3 +1,12 @@
+# Advent Of Code Easter eggs reveal
+
+The prose in every Advent of Code puzzle has an Easter egg somewhere, which is some extra text revealed by a hover mouseover event.
+They are hidden until you've completed all stars for that year, after which they are highlighted in the prose like this:
+
+![2026-q11-easter-egg.png](2026-q11-easter-egg.png)
+
+The userscript ``easter-eggs.user.js`` will highlight them immediately as you work through the days, so you don't have to go back and find them later.
+
 # last-star-timestamp column on your private leaderboards
 
 Here's a script for showing the time of last star on your private leaderboards. I've tried not to mess up the minimalist aesthetic of the website. It looks like this (before/after):
